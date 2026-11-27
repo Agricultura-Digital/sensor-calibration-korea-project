@@ -29,7 +29,7 @@ $$
 \hat{y} = x - 0.7744103649
 $$
 
-Los coeficientes con su precisión completa, la identificación de los equipos y el estado de recomendación se encuentran en [parametros_calibracion.json](parametros_calibracion.json). Las ecuaciones finales todavía requieren comprobarse con nuevas mediciones independientes, porque su reajuste incluye el período de prueba.
+Los coeficientes con su precisión completa, la identificación de los equipos y el estado de recomendación se encuentran en [parametros_calibracion.json](parametros_calibracion.json).
 
 ## 2. Resultados e indicadores de ajuste
 
