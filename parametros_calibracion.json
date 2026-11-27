@@ -1,0 +1,107 @@
+{
+  "referencia": "CR1000X-TEROS10",
+  "unidad_entrada_salida": "% v/v",
+  "entrada": "filtrado",
+  "orden_coeficientes": [
+    "a",
+    "b",
+    "c",
+    "d"
+  ],
+  "expresion": "a + b*x + c*x**2 + d*x**3",
+  "proveedores": {
+    "Mirae": {
+      "modelo": "lineal",
+      "coef_ajuste": [
+        4.561336775178827,
+        0.5919625553192003,
+        0.0,
+        0.0
+      ],
+      "coef_total": [
+        4.528728057744371,
+        0.5465481443125142,
+        0.0,
+        0.0
+      ],
+      "ecuacion_total": "y = 4.52872806 + 0.546548144 x",
+      "recomendado": true
+    },
+    "KNCO": {
+      "modelo": "desplazamiento",
+      "coef_ajuste": [
+        -3.045942209229371,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "coef_total": [
+        -3.3095546988482347,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "ecuacion_total": "y = -3.3095547 + 1 x",
+      "recomendado": true
+    },
+    "Geotrace": {
+      "modelo": "desplazamiento",
+      "coef_ajuste": [
+        0.08360409718913778,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "coef_total": [
+        -0.7744103648863035,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "ecuacion_total": "y = -0.774410365 + 1 x",
+      "recomendado": false
+    }
+  },
+  "equipos": {
+    "Mirae_Chile3": {
+      "proveedor": "Mirae",
+      "rango_x": [
+        0.8,
+        60.7
+      ],
+      "recomendado": true
+    },
+    "Mirae_Chile7": {
+      "proveedor": "Mirae",
+      "rango_x": [
+        0.0,
+        56.7
+      ],
+      "recomendado": true
+    },
+    "KSS25A0004": {
+      "proveedor": "KNCO",
+      "rango_x": [
+        9.571597725152968,
+        44.05590891838074
+      ],
+      "recomendado": true
+    },
+    "KSS25A0007": {
+      "proveedor": "KNCO",
+      "rango_x": [
+        7.78726115822792,
+        44.327440857887275
+      ],
+      "recomendado": true
+    },
+    "SGD-066136_s2": {
+      "proveedor": "Geotrace",
+      "rango_x": [
+        4.74,
+        40.5
+      ],
+      "recomendado": false
+    }
+  }
+}

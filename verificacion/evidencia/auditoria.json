@@ -1,0 +1,697 @@
+{
+  "controles": 309,
+  "fallos": 0,
+  "pares": 41799,
+  "fuentes": [
+    {
+      "archivo": "KSS25A0004_sftp_knco_filt1795727088.csv",
+      "sha256": "5f289d0c360499ec74aa8e713bc20d6d764721694c1164e9337aa4d5096b8210",
+      "bytes": 402955,
+      "filas": 6444,
+      "originales_validos": 6444,
+      "filtrados_validos": 6400,
+      "rechazados_filtro": 44,
+      "duplicados_fecha": 0,
+      "inicio": "2026-10-06 00:05:16",
+      "fin": "2026-11-20 21:01:33"
+    },
+    {
+      "archivo": "KSS25A0007_sftp_knco_filt1795727080.csv",
+      "sha256": "2110a6c108ce9a4ff7acf238b04b09eaea506c55ed3e9b07544677be0af374fb",
+      "bytes": 497474,
+      "filas": 8004,
+      "originales_validos": 7901,
+      "filtrados_validos": 7899,
+      "rechazados_filtro": 2,
+      "duplicados_fecha": 0,
+      "inicio": "2026-08-27 20:21:11",
+      "fin": "2026-11-19 10:05:51"
+    },
+    {
+      "archivo": "Mirae_Chile3_horario_verano_filt1795725678.csv",
+      "sha256": "23a1efd239021846c5174fe977a1e46b16cd4d7c271159b749a650e77e92da92",
+      "bytes": 396015,
+      "filas": 11586,
+      "originales_validos": 11586,
+      "filtrados_validos": 11237,
+      "rechazados_filtro": 349,
+      "duplicados_fecha": 0,
+      "inicio": "2026-08-17 13:39:09",
+      "fin": "2026-11-24 11:11:52"
+    },
+    {
+      "archivo": "Mirae_Chile7_horario_verano_filt1795725667.csv",
+      "sha256": "6ed3ce50f4dd039e35af7baf5a544327497cda90434a5f126fedb7e8b31a9031",
+      "bytes": 452335,
+      "filas": 12846,
+      "originales_validos": 12846,
+      "filtrados_validos": 12472,
+      "rechazados_filtro": 374,
+      "duplicados_fecha": 0,
+      "inicio": "2026-08-17 13:43:52",
+      "fin": "2026-11-24 11:17:43"
+    },
+    {
+      "archivo": "SGD-066136_s2_filt1795725589.csv",
+      "sha256": "00fd0d00da0f803298bc72697aa082e6f80e68e63b0cd5a6dc2120c9cc2f97d5",
+      "bytes": 265683,
+      "filas": 7379,
+      "originales_validos": 7379,
+      "filtrados_validos": 6794,
+      "rechazados_filtro": 585,
+      "duplicados_fecha": 30,
+      "inicio": "2026-08-04 10:37:23",
+      "fin": "2026-11-25 12:25:00"
+    },
+    {
+      "archivo": "cr1000x_teros10_filt1795724806.csv",
+      "sha256": "45f8f4763fcad3031bec9d5d35083117ad947768bd0dfda7c3bec834bed64d17",
+      "bytes": 446916,
+      "filas": 13261,
+      "originales_validos": 13261,
+      "filtrados_validos": 13217,
+      "rechazados_filtro": 44,
+      "duplicados_fecha": 0,
+      "inicio": "2026-08-24 16:10:00",
+      "fin": "2026-11-24 19:10:00"
+    }
+  ],
+  "metricas": [
+    {
+      "equipo": "Mirae_Chile3",
+      "n_total": 10426,
+      "n_ajuste": 7736,
+      "n_separacion": 115,
+      "n_prueba": 2575,
+      "rmse_antes_prueba": 11.861305123100955,
+      "rmse_despues_prueba": 4.036309880869458,
+      "reduccion_pct": 65.97077776029568,
+      "rmse_antes_total": 7.576252817346441,
+      "rmse_despues_total": 1.8673744140825383,
+      "sesgo_total": 0.6283301178381974,
+      "inicio": "2026-08-25 01:10:00",
+      "fin": "2026-11-24 11:10:00",
+      "rango_x_min": 0.8,
+      "rango_x_max": 60.7
+    },
+    {
+      "equipo": "Mirae_Chile7",
+      "n_total": 11558,
+      "n_ajuste": 8589,
+      "n_separacion": 127,
+      "n_prueba": 2842,
+      "rmse_antes_prueba": 8.681164140680583,
+      "rmse_despues_prueba": 2.570743573224646,
+      "reduccion_pct": 70.38711016673501,
+      "rmse_antes_total": 6.015017544579763,
+      "rmse_despues_total": 1.9293015786829688,
+      "sesgo_total": -0.6283301178381848,
+      "inicio": "2026-08-24 16:20:00",
+      "fin": "2026-11-24 11:20:00",
+      "rango_x_min": 0.0,
+      "rango_x_max": 56.7
+    },
+    {
+      "equipo": "KSS25A0004",
+      "n_total": 6356,
+      "n_ajuste": 3610,
+      "n_separacion": 144,
+      "n_prueba": 2602,
+      "rmse_antes_prueba": 5.012948724741611,
+      "rmse_despues_prueba": 2.353264862902158,
+      "reduccion_pct": 53.05627501658806,
+      "rmse_antes_total": 4.73979429892587,
+      "rmse_despues_total": 1.8489135266696255,
+      "sesgo_total": 1.2228256062932945,
+      "inicio": "2026-10-06 00:10:00",
+      "fin": "2026-11-20 21:00:00",
+      "rango_x_min": 9.57159772515297,
+      "rango_x_max": 44.05590891838074
+    },
+    {
+      "equipo": "KSS25A0007",
+      "n_total": 7786,
+      "n_ajuste": 5227,
+      "n_separacion": 143,
+      "n_prueba": 2416,
+      "rmse_antes_prueba": 3.495126579515804,
+      "rmse_despues_prueba": 1.8828597035680992,
+      "reduccion_pct": 46.12899817124963,
+      "rmse_antes_total": 2.730731837590805,
+      "rmse_despues_total": 2.1442389154484314,
+      "sesgo_total": -1.222825606293297,
+      "inicio": "2026-08-28 11:20:00",
+      "fin": "2026-11-19 10:10:00",
+      "rango_x_min": 7.7872611582279205,
+      "rango_x_max": 44.32744085788727
+    },
+    {
+      "equipo": "SGD-066136_s2",
+      "n_total": 5673,
+      "n_ajuste": 4198,
+      "n_separacion": 62,
+      "n_prueba": 1413,
+      "rmse_antes_prueba": 3.779756139697886,
+      "rmse_despues_prueba": 3.8497289345290455,
+      "reduccion_pct": -1.8512515687520548,
+      "rmse_antes_total": 2.2190701010829255,
+      "rmse_despues_total": 2.079557813641362,
+      "sesgo_total": -2.404798259579398e-16,
+      "inicio": "2026-08-24 16:30:00",
+      "fin": "2026-11-24 18:50:00",
+      "rango_x_min": 4.74,
+      "rango_x_max": 40.5
+    }
+  ],
+  "modelos": [
+    {
+      "proveedor": "Mirae",
+      "modelo": "factor",
+      "coef_ajuste": [
+        0.0,
+        0.775267849057672,
+        0.0,
+        0.0
+      ],
+      "coef_total": [
+        0.0,
+        0.7084439456373296,
+        0.0,
+        0.0
+      ],
+      "cv": 4.308869992026909,
+      "rmse_prueba": 4.372389995663409,
+      "rmse_total": 3.7423556090389147,
+      "admisible": true
+    },
+    {
+      "proveedor": "Mirae",
+      "modelo": "desplazamiento",
+      "coef_ajuste": [
+        0.5956836001063379,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "coef_total": [
+        -1.723270688068786,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "cv": 5.422800840002483,
+      "rmse_prueba": 10.895562177207344,
+      "rmse_total": 6.61969482246871,
+      "admisible": true
+    },
+    {
+      "proveedor": "Mirae",
+      "modelo": "lineal",
+      "coef_ajuste": [
+        4.561336775178815,
+        0.5919625553192,
+        0.0,
+        0.0
+      ],
+      "coef_total": [
+        4.528728057744374,
+        0.5465481443125142,
+        0.0,
+        0.0
+      ],
+      "cv": 1.7517040313135777,
+      "rmse_prueba": 3.383823279493202,
+      "rmse_total": 1.8985905013823674,
+      "admisible": true
+    },
+    {
+      "proveedor": "Mirae",
+      "modelo": "cuadratica",
+      "coef_ajuste": [
+        4.5561670788716855,
+        0.5930684454600844,
+        -2.3065796750633064e-05,
+        0.0
+      ],
+      "coef_total": [
+        5.013546506391873,
+        0.4597027620163545,
+        0.001847558134776076,
+        0.0
+      ],
+      "cv": 2.631515904511468,
+      "rmse_prueba": 3.387097446379654,
+      "rmse_total": 1.8593149493942864,
+      "admisible": true
+    },
+    {
+      "proveedor": "Mirae",
+      "modelo": "cubica",
+      "coef_ajuste": [
+        3.7059125730799707,
+        0.8818392455159245,
+        -0.016771428870448468,
+        0.0002223878496833879
+      ],
+      "coef_total": [
+        3.9025781467189655,
+        0.7986746234582636,
+        -0.01635576916045151,
+        0.00023830328270924107
+      ],
+      "cv": 2.443288461247577,
+      "rmse_prueba": 2.942005492421363,
+      "rmse_total": 1.701416883713545,
+      "admisible": true
+    },
+    {
+      "proveedor": "KNCO",
+      "modelo": "factor",
+      "coef_ajuste": [
+        0.0,
+        0.8567174273842904,
+        0.0,
+        0.0
+      ],
+      "coef_total": [
+        0.0,
+        0.8446493148600674,
+        0.0,
+        0.0
+      ],
+      "cv": 2.748026485455548,
+      "rmse_prueba": 2.1198546674309053,
+      "rmse_total": 2.295159819824597,
+      "admisible": true
+    },
+    {
+      "proveedor": "KNCO",
+      "modelo": "desplazamiento",
+      "coef_ajuste": [
+        -3.045942209229371,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "coef_total": [
+        -3.309554698848235,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "cv": 2.0124824357995292,
+      "rmse_prueba": 2.13108143653527,
+      "rmse_total": 2.0020291900501075,
+      "admisible": true
+    },
+    {
+      "proveedor": "KNCO",
+      "modelo": "lineal",
+      "coef_ajuste": [
+        -2.7867065577911285,
+        0.9835620481657438,
+        0.0,
+        0.0
+      ],
+      "coef_total": [
+        -2.517364557325753,
+        0.9550117062346294,
+        0.0,
+        0.0
+      ],
+      "cv": 2.1887172765440277,
+      "rmse_prueba": 2.06315251234823,
+      "rmse_total": 1.9551865820924685,
+      "admisible": true
+    },
+    {
+      "proveedor": "KNCO",
+      "modelo": "cuadratica",
+      "coef_ajuste": [
+        -3.1456825033173472,
+        1.026643213788121,
+        -0.0009248639034633043,
+        0.0
+      ],
+      "coef_total": [
+        -2.0144394011988003,
+        0.8982097371090423,
+        0.0012380966415963572,
+        0.0
+      ],
+      "cv": 3.5200294403261094,
+      "rmse_prueba": 2.088142452277503,
+      "rmse_total": 1.9522268128251379,
+      "admisible": true
+    },
+    {
+      "proveedor": "KNCO",
+      "modelo": "cubica",
+      "coef_ajuste": [
+        -11.387458660306862,
+        2.4484319950895492,
+        -0.06935066118517086,
+        0.0009509966090969651
+      ],
+      "coef_total": [
+        -10.403775406831205,
+        2.3066660475538385,
+        -0.06615426174102554,
+        0.0009451990630317857
+      ],
+      "cv": 3.2473903185926436,
+      "rmse_prueba": 1.842636459126479,
+      "rmse_total": 1.7866887717408113,
+      "admisible": true
+    },
+    {
+      "proveedor": "Geotrace",
+      "modelo": "factor",
+      "coef_ajuste": [
+        0.0,
+        0.9808661339306454,
+        0.0,
+        0.0
+      ],
+      "coef_total": [
+        0.0,
+        0.9276630781336578,
+        0.0,
+        0.0
+      ],
+      "cv": 1.3179220480029186,
+      "rmse_prueba": 3.508024977277285,
+      "rmse_total": 1.9203682239035458,
+      "admisible": true
+    },
+    {
+      "proveedor": "Geotrace",
+      "modelo": "desplazamiento",
+      "coef_ajuste": [
+        0.08360409718913772,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "coef_total": [
+        -0.7744103648863035,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "cv": 1.2916696264725918,
+      "rmse_prueba": 3.8497289345290455,
+      "rmse_total": 2.079557813641363,
+      "admisible": true
+    },
+    {
+      "proveedor": "Geotrace",
+      "modelo": "lineal",
+      "coef_ajuste": [
+        0.764865149640365,
+        0.9332862462174576,
+        0.0,
+        0.0
+      ],
+      "coef_total": [
+        0.5088154585817083,
+        0.9000247599096218,
+        0.0,
+        0.0
+      ],
+      "cv": 1.3463862608045527,
+      "rmse_prueba": 3.4818567134432525,
+      "rmse_total": 1.8998481948510855,
+      "admisible": true
+    },
+    {
+      "proveedor": "Geotrace",
+      "modelo": "cuadratica",
+      "coef_ajuste": [
+        1.8253618615936789,
+        0.7497579201790154,
+        0.004956472382069679,
+        0.0
+      ],
+      "coef_total": [
+        3.165595164277641,
+        0.47023051590985093,
+        0.012102606493001959,
+        0.0
+      ],
+      "cv": 1.8423116075668438,
+      "rmse_prueba": 3.03660067921698,
+      "rmse_total": 1.5892380765130498,
+      "admisible": true
+    },
+    {
+      "proveedor": "Geotrace",
+      "modelo": "cubica",
+      "coef_ajuste": [
+        -1.4199285202685537,
+        1.5629993327938743,
+        -0.04610766195195144,
+        0.0008535391756157424
+      ],
+      "coef_total": [
+        2.339596462624974,
+        0.6713735780203257,
+        -0.0001417669419586654,
+        0.0002040870533619498
+      ],
+      "cv": 1.8055274043145422,
+      "rmse_prueba": 3.159962153300776,
+      "rmse_total": 1.5832274933011277,
+      "admisible": true
+    }
+  ],
+  "seleccion_pares": [
+    {
+      "equipo": "Mirae_Chile3",
+      "sin_referencia_5min": 810,
+      "sensor_sin_filtrado": 349,
+      "referencia_sin_filtrado": 1,
+      "parejas": 10426
+    },
+    {
+      "equipo": "Mirae_Chile7",
+      "sin_referencia_5min": 913,
+      "sensor_sin_filtrado": 374,
+      "referencia_sin_filtrado": 1,
+      "parejas": 11558
+    },
+    {
+      "equipo": "KSS25A0004",
+      "sensor_sin_filtrado": 44,
+      "referencia_sin_filtrado": 1,
+      "colision_referencia": 43,
+      "parejas": 6356
+    },
+    {
+      "equipo": "KSS25A0007",
+      "sensor_sin_filtrado": 105,
+      "sin_referencia_5min": 6,
+      "referencia_sin_filtrado": 43,
+      "colision_referencia": 64,
+      "parejas": 7786
+    },
+    {
+      "equipo": "SGD-066136_s2",
+      "sin_referencia_5min": 933,
+      "duplicada_identica": 30,
+      "sensor_sin_filtrado": 576,
+      "referencia_sin_filtrado": 1,
+      "colision_referencia": 166,
+      "parejas": 5673
+    }
+  ],
+  "salidas": [
+    {
+      "equipo": "Mirae_Chile3",
+      "archivo": "Mirae_Chile3_horario_verano_filt1795725678.csv",
+      "filas_csv": 11586,
+      "pares": 10426,
+      "max_error_redondeo_calibrado": 4.9315218575429753e-11,
+      "ajuste_relativo": 11237,
+      "sin_lectura_filtrada": 349
+    },
+    {
+      "equipo": "Mirae_Chile7",
+      "archivo": "Mirae_Chile7_horario_verano_filt1795725667.csv",
+      "filas_csv": 12846,
+      "pares": 11558,
+      "max_error_redondeo_calibrado": 4.9315218575429753e-11,
+      "ajuste_relativo": 12472,
+      "sin_lectura_filtrada": 374
+    },
+    {
+      "equipo": "KSS25A0004",
+      "archivo": "KSS25A0004_sftp_knco_filt1795727088.csv",
+      "filas_csv": 6444,
+      "pares": 6356,
+      "max_error_redondeo_calibrado": 5.000089231543825e-11,
+      "ajuste_relativo": 6400,
+      "sin_lectura_filtrada": 44
+    },
+    {
+      "equipo": "KSS25A0007",
+      "archivo": "KSS25A0007_sftp_knco_filt1795727080.csv",
+      "filas_csv": 8004,
+      "pares": 7786,
+      "max_error_redondeo_calibrado": 4.9885429120877234e-11,
+      "sin_lectura_filtrada": 105,
+      "ajuste_relativo": 7856,
+      "fuera_rango_calibracion": 43
+    },
+    {
+      "equipo": "SGD-066136_s2",
+      "archivo": "SGD-066136_s2_filt1795725589.csv",
+      "filas_csv": 7379,
+      "pares": 5673,
+      "max_error_redondeo_calibrado": 1.3706369372812333e-11,
+      "fuera_rango_calibracion": 426,
+      "propuesta_no_validada": 6368,
+      "sin_lectura_filtrada": 585
+    }
+  ],
+  "reproduccion": [
+    {
+      "archivo": "csv_calibrados/KSS25A0004_calibrado.csv",
+      "identico_bytes": true,
+      "sha256_original": "37a40194d7a220209ddaad18e01b858dbb7a89a9f08c1784d1734db74d96646e",
+      "sha256_reproducido": "37a40194d7a220209ddaad18e01b858dbb7a89a9f08c1784d1734db74d96646e"
+    },
+    {
+      "archivo": "csv_calibrados/KSS25A0007_calibrado.csv",
+      "identico_bytes": true,
+      "sha256_original": "3591be01d678e3497a0b82701a28ea7084c740cf425eb040db27a0aa54ebbe7a",
+      "sha256_reproducido": "3591be01d678e3497a0b82701a28ea7084c740cf425eb040db27a0aa54ebbe7a"
+    },
+    {
+      "archivo": "csv_calibrados/Mirae_Chile3_calibrado.csv",
+      "identico_bytes": true,
+      "sha256_original": "cb92be05df565917bc132414d5cc16012e2dd15eb18ecb1250141867c7318405",
+      "sha256_reproducido": "cb92be05df565917bc132414d5cc16012e2dd15eb18ecb1250141867c7318405"
+    },
+    {
+      "archivo": "csv_calibrados/Mirae_Chile7_calibrado.csv",
+      "identico_bytes": true,
+      "sha256_original": "f11b260315de57da31bd8dda0a20c500424940a2f54b83e79b56410080100b19",
+      "sha256_reproducido": "f11b260315de57da31bd8dda0a20c500424940a2f54b83e79b56410080100b19"
+    },
+    {
+      "archivo": "csv_calibrados/SGD-066136_s2_calibrado.csv",
+      "identico_bytes": true,
+      "sha256_original": "a2299eef986dcef71ddaec01c683c4a63bb96c67c4d1d36a81a2c249d4675873",
+      "sha256_reproducido": "a2299eef986dcef71ddaec01c683c4a63bb96c67c4d1d36a81a2c249d4675873"
+    },
+    {
+      "archivo": "graficos/Geotrace_curva.png",
+      "identico_bytes": true,
+      "sha256_original": "093e143c1a8266bfa2a16e9853b0c47740fb066d905962ff89a7271162b6268c",
+      "sha256_reproducido": "093e143c1a8266bfa2a16e9853b0c47740fb066d905962ff89a7271162b6268c"
+    },
+    {
+      "archivo": "graficos/KNCO_curva.png",
+      "identico_bytes": true,
+      "sha256_original": "19dc0b64bbe7e0e5e1bcf38ca8f8229f87f2a30f22e3ab3530121d67bc205182",
+      "sha256_reproducido": "19dc0b64bbe7e0e5e1bcf38ca8f8229f87f2a30f22e3ab3530121d67bc205182"
+    },
+    {
+      "archivo": "graficos/KSS25A0004_comparacion.png",
+      "identico_bytes": true,
+      "sha256_original": "014f189c8ea23310336ac3ef20ea1da128929cbfd59323841d82912442386e36",
+      "sha256_reproducido": "014f189c8ea23310336ac3ef20ea1da128929cbfd59323841d82912442386e36"
+    },
+    {
+      "archivo": "graficos/KSS25A0007_comparacion.png",
+      "identico_bytes": true,
+      "sha256_original": "d9880c51fcbdd76f9d45543c8ae8cc59b8295ff8ed68019de3ee8a3d81f38e6e",
+      "sha256_reproducido": "d9880c51fcbdd76f9d45543c8ae8cc59b8295ff8ed68019de3ee8a3d81f38e6e"
+    },
+    {
+      "archivo": "graficos/Mirae_Chile3_comparacion.png",
+      "identico_bytes": true,
+      "sha256_original": "136acd2b426b245c4c41c9892ccd7425a6035947c95c04edb0f0cfe9db971e1d",
+      "sha256_reproducido": "136acd2b426b245c4c41c9892ccd7425a6035947c95c04edb0f0cfe9db971e1d"
+    },
+    {
+      "archivo": "graficos/Mirae_Chile7_comparacion.png",
+      "identico_bytes": true,
+      "sha256_original": "bede4858760cc0379e930d418d2ad9c6a93884aeccc11ddc95594401fe41a0d4",
+      "sha256_reproducido": "bede4858760cc0379e930d418d2ad9c6a93884aeccc11ddc95594401fe41a0d4"
+    },
+    {
+      "archivo": "graficos/Mirae_curva.png",
+      "identico_bytes": true,
+      "sha256_original": "57b6b0be39396ea49849201cf6ea44c632bc8cf532039b27395aef57cfdb57fb",
+      "sha256_reproducido": "57b6b0be39396ea49849201cf6ea44c632bc8cf532039b27395aef57cfdb57fb"
+    },
+    {
+      "archivo": "graficos/SGD-066136_s2_comparacion.png",
+      "identico_bytes": true,
+      "sha256_original": "dd4e52ee08fc328ac0fc4a8fcc38b7eda7ce7078ac7ecc1ba13342505cf9ba70",
+      "sha256_reproducido": "dd4e52ee08fc328ac0fc4a8fcc38b7eda7ce7078ac7ecc1ba13342505cf9ba70"
+    },
+    {
+      "archivo": "graficos/resumen_validacion.png",
+      "identico_bytes": true,
+      "sha256_original": "59202dd516b57c71a687ced37137a047f1fc77efa642de97fe1a1c2d1dc3005d",
+      "sha256_reproducido": "59202dd516b57c71a687ced37137a047f1fc77efa642de97fe1a1c2d1dc3005d"
+    },
+    {
+      "archivo": "parametros_calibracion.json",
+      "identico_bytes": true,
+      "sha256_original": "2c8ac690d9b9e6e2c911ac4c27542b7b13bf89f73dfa82121bff1b6a8ac3a064",
+      "sha256_reproducido": "2c8ac690d9b9e6e2c911ac4c27542b7b13bf89f73dfa82121bff1b6a8ac3a064"
+    },
+    {
+      "archivo": "pares/KSS25A0004_pares.csv",
+      "identico_bytes": true,
+      "sha256_original": "94ed18b80a0bd348eca041bb1a2a0648af1517dfd342e95273f38558a72d8fa0",
+      "sha256_reproducido": "94ed18b80a0bd348eca041bb1a2a0648af1517dfd342e95273f38558a72d8fa0"
+    },
+    {
+      "archivo": "pares/KSS25A0007_pares.csv",
+      "identico_bytes": true,
+      "sha256_original": "930dd22eb35a8940d3541f630873d3ce799d00d6f945dd5a5ea32b558c3e1a97",
+      "sha256_reproducido": "930dd22eb35a8940d3541f630873d3ce799d00d6f945dd5a5ea32b558c3e1a97"
+    },
+    {
+      "archivo": "pares/Mirae_Chile3_pares.csv",
+      "identico_bytes": true,
+      "sha256_original": "201a3033f36d3944dcbe1ea63b304892fce3210a788992f0601d5728f8df4d67",
+      "sha256_reproducido": "201a3033f36d3944dcbe1ea63b304892fce3210a788992f0601d5728f8df4d67"
+    },
+    {
+      "archivo": "pares/Mirae_Chile7_pares.csv",
+      "identico_bytes": true,
+      "sha256_original": "d73b90e95e33ccf45b9da791e18eefc9b6c1f62033d4366b52cffedd2e3f935c",
+      "sha256_reproducido": "d73b90e95e33ccf45b9da791e18eefc9b6c1f62033d4366b52cffedd2e3f935c"
+    },
+    {
+      "archivo": "pares/SGD-066136_s2_pares.csv",
+      "identico_bytes": true,
+      "sha256_original": "6bcd247652fea8c3f1a6575f6b7f30af056dbc1bd60b1cc3b0d3338801f4f80a",
+      "sha256_reproducido": "6bcd247652fea8c3f1a6575f6b7f30af056dbc1bd60b1cc3b0d3338801f4f80a"
+    },
+    {
+      "archivo": "pares_todos.csv",
+      "identico_bytes": true,
+      "sha256_original": "62b25dd9409a4a76aad7b7976e48f98d52264a9237faebdfbe1a1a52bdc834e2",
+      "sha256_reproducido": "62b25dd9409a4a76aad7b7976e48f98d52264a9237faebdfbe1a1a52bdc834e2"
+    },
+    {
+      "archivo": "resultados.json",
+      "identico_bytes": true,
+      "sha256_original": "b60ebc0f816c21ec6d8ccc32d4c05ea763362c436dafc6bec24aa8cdf24051e0",
+      "sha256_reproducido": "b60ebc0f816c21ec6d8ccc32d4c05ea763362c436dafc6bec24aa8cdf24051e0"
+    },
+    {
+      "archivo": "resumen_calibracion.csv",
+      "identico_bytes": true,
+      "sha256_original": "698380fa42563d5b476ad271425add6500b9b965d46e2907097017071209842d",
+      "sha256_reproducido": "698380fa42563d5b476ad271425add6500b9b965d46e2907097017071209842d"
+    }
+  ]
+}

@@ -1,0 +1,155 @@
+{
+  "referencia": "CR1000X-TEROS10",
+  "fecha": "2026-11-26",
+  "ecuacion": "y = a + b*x + c*x**2 + d*x**3",
+  "entrada": "filtrado en escala porcentual de los CSV originales",
+  "salida": "humedad equivalente a TEROS10 (% v/v)",
+  "advertencia": "Los coeficientes finales usan todos los datos y requieren evaluación futura. Los coeficientes de prueba son los que sustentan las métricas temporales. No extrapolar.",
+  "sensores": [
+    {
+      "id": "Mirae_Chile3",
+      "nombre": "Mirae Chile3",
+      "modelo": "cubica",
+      "recomendado": true,
+      "coeficientes_finales": {
+        "a": 2.8268469977911126,
+        "b": 0.9328953380611785,
+        "c": -0.023077924973482024,
+        "d": 0.0003115351218502881
+      },
+      "rango_x_final": [
+        0.8,
+        60.7
+      ],
+      "coeficientes_prueba": {
+        "a": 2.607760607490911,
+        "b": 1.01134235472155,
+        "c": -0.023719771815365897,
+        "d": 0.00030117205195701925
+      },
+      "rango_x_ajuste_prueba": [
+        0.8,
+        60.7
+      ],
+      "rmse_antes_prueba": 11.861305123100955,
+      "rmse_despues_prueba": 2.5210002439125874,
+      "mejora_rmse_prueba_pct": 78.74601304199895
+    },
+    {
+      "id": "Mirae_Chile7",
+      "nombre": "Mirae Chile7",
+      "modelo": "lineal",
+      "recomendado": true,
+      "coeficientes_finales": {
+        "a": 4.8214843619459415,
+        "b": 0.5730064099442795,
+        "c": 0.0,
+        "d": 0.0
+      },
+      "rango_x_final": [
+        0.0,
+        56.7
+      ],
+      "coeficientes_prueba": {
+        "a": 4.925175280575502,
+        "b": 0.6209042532526453,
+        "c": 0.0,
+        "d": 0.0
+      },
+      "rango_x_ajuste_prueba": [
+        0.0,
+        56.7
+      ],
+      "rmse_antes_prueba": 8.68116414068058,
+      "rmse_despues_prueba": 3.386342224400733,
+      "mejora_rmse_prueba_pct": 60.99207238195069
+    },
+    {
+      "id": "KSS25A0004",
+      "nombre": "KNCO KSS25A0004",
+      "modelo": "cubica",
+      "recomendado": true,
+      "coeficientes_finales": {
+        "a": -16.719648536597482,
+        "b": 2.923308251983704,
+        "c": -0.08789099166199761,
+        "d": 0.0011915002837731936
+      },
+      "rango_x_final": [
+        9.571597725152968,
+        44.05590891838074
+      ],
+      "coeficientes_prueba": {
+        "a": -18.78150202808708,
+        "b": 3.298898549856334,
+        "c": -0.10415860519834463,
+        "d": 0.0013892924031690033
+      },
+      "rango_x_ajuste_prueba": [
+        9.571597725152968,
+        44.05590891838074
+      ],
+      "rmse_antes_prueba": 5.0129487247416105,
+      "rmse_despues_prueba": 1.5576443281032775,
+      "mejora_rmse_prueba_pct": 68.92758307270408
+    },
+    {
+      "id": "KSS25A0007",
+      "nombre": "KNCO KSS25A0007",
+      "modelo": "desplazamiento",
+      "recomendado": true,
+      "coeficientes_finales": {
+        "a": -2.086729092554938,
+        "b": 1.0,
+        "c": 0.0,
+        "d": 0.0
+      },
+      "rango_x_final": [
+        7.78726115822792,
+        44.327440857887275
+      ],
+      "coeficientes_prueba": {
+        "a": -1.69615930551002,
+        "b": 1.0,
+        "c": 0.0,
+        "d": 0.0
+      },
+      "rango_x_ajuste_prueba": [
+        7.78726115822792,
+        44.327440857887275
+      ],
+      "rmse_antes_prueba": 3.495126579515804,
+      "rmse_despues_prueba": 2.2578930889198014,
+      "mejora_rmse_prueba_pct": 35.398817823856966
+    },
+    {
+      "id": "SGD-066136_s2",
+      "nombre": "Geotrace SGD-066136 S2",
+      "modelo": "desplazamiento",
+      "recomendado": false,
+      "coeficientes_finales": {
+        "a": -0.7744103648863037,
+        "b": 1.0,
+        "c": 0.0,
+        "d": 0.0
+      },
+      "rango_x_final": [
+        4.74,
+        40.5
+      ],
+      "coeficientes_prueba": {
+        "a": 0.0836040971891377,
+        "b": 1.0,
+        "c": 0.0,
+        "d": 0.0
+      },
+      "rango_x_ajuste_prueba": [
+        4.74,
+        40.5
+      ],
+      "rmse_antes_prueba": 3.7797561396978856,
+      "rmse_despues_prueba": 3.8497289345290455,
+      "mejora_rmse_prueba_pct": -1.851251568752077
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+ANTECEDENTES DEL ANALISIS INDIVIDUAL DEL 26-11-2026
+
+Estos documentos y resultados conservan una curva por equipo. Se incluyen como antecedentes históricos. Las ecuaciones actuales son compartidas por proveedor y se encuentran en el README y parametros_calibracion.json de la carpeta principal.

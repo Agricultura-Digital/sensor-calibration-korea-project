@@ -1,0 +1,18 @@
+Entorno utilizado el 27-11-2026 para la verificación numérica y gráfica
+
+Python: 3.12.14
+numpy: 2.3.5
+pandas: 2.2.3
+matplotlib: 3.10.8
+Pillow: 13.0.0
+Sistema: Linux
+Fuente tipográfica de los gráficos: DejaVu Sans
+Backend gráfico: Agg
+
+Estos datos describen el entorno observado; no son una validación de todas
+las versiones posibles de Python o sus bibliotecas.
+La identidad byte por byte de los PNG puede variar entre entornos aunque
+los coeficientes, las parejas y las métricas se mantengan iguales.
+
+El análisis usa fechas sin zona horaria incorporada, tal como aparecen
+en los CSV. No modifica sus horarios.

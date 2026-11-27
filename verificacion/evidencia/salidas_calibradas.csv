@@ -1,0 +1,6 @@
+equipo;archivo;filas_csv;pares;max_error_redondeo_calibrado;ajuste_relativo;sin_lectura_filtrada;fuera_rango_calibracion;propuesta_no_validada
+Mirae_Chile3;Mirae_Chile3_horario_verano_filt1795725678.csv;11586;10426;4.9315218575429753e-11;11237.0;349;;
+Mirae_Chile7;Mirae_Chile7_horario_verano_filt1795725667.csv;12846;11558;4.9315218575429753e-11;12472.0;374;;
+KSS25A0004;KSS25A0004_sftp_knco_filt1795727088.csv;6444;6356;5.000089231543825e-11;6400.0;44;;
+KSS25A0007;KSS25A0007_sftp_knco_filt1795727080.csv;8004;7786;4.9885429120877234e-11;7856.0;105;43.0;
+SGD-066136_s2;SGD-066136_s2_filt1795725589.csv;7379;5673;1.3706369372812333e-11;;585;426.0;6368.0
