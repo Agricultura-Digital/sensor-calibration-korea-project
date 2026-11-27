@@ -29,8 +29,6 @@ $$
 \hat{y} = x - 0.7744103649
 $$
 
-Aunque la ecuación reduce ligeramente el error al reajustarse con todo el historial, no mejora la prueba temporal. Por esta razón, **no se recomienda incorporarla a la corrección operativa de las lecturas Geotrace**.
-
 Los coeficientes con su precisión completa, la identificación de los equipos y el estado de recomendación se encuentran en [parametros_calibracion.json](parametros_calibracion.json). Las ecuaciones finales todavía requieren comprobarse con nuevas mediciones independientes, porque su reajuste incluye el período de prueba.
 
 ## 2. Resultados e indicadores de ajuste
